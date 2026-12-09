@@ -1,2 +1,0 @@
-[console_scripts]
-slider_gui = arm_control.slider_gui:main
